@@ -150,7 +150,7 @@ Each student record is represented as a dictionary containing three fields:
 
 ## Author
 
-**Your Name**
+**Faizan Ahmad**
 
 ## License
 
